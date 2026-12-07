@@ -12,7 +12,7 @@ from telegram.ext import (
     CallbackQueryHandler,
 )
 
-TOKEN = os.environ["9249147316:AAHNtVVNSfSCuvfkE_VvdequealHPIB-pus"]
+TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 ADMIN_ID = int(os.environ["8362572817"])
 DATABASE_URL = os.environ["DATABASE_URL"]
 BASE_URL = os.environ["APP_BASE_URL"].rstrip("/")
